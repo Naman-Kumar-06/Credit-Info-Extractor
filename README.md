@@ -2,7 +2,6 @@
 
 *Transform manual credit document processing into intelligent, automated workflows using local AI and microservices architecture.*
 
-This project is a comprehensive tutorial that guides you through building a scalable OCR system for credit request document processing. You'll learn how to extract, analyze, and validate financial data from PDFs and scanned documents using local AI models and microservices architecture. The tutorial covers everything from infrastructure setup to advanced spatial analysis techniques, providing you with the skills to build production-ready document processing systems.
 
 ![Credit OCR System Architecture](docs/imgs/architecture.png)
 
